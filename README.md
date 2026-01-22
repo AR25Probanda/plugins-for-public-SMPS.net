@@ -1,2 +1,2 @@
-# plugins-for-public-SMPS.net
+# plugins
 Best website to download plugins
